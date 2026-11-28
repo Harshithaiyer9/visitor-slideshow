@@ -48,38 +48,38 @@ PHP with MySQLi support.
 A web browser such as Google Chrome.
 
 5. Database Structure
-The project uses a MySQL database named `visitor_slideshow`.
+The project uses a MySQL database named visitor_slideshow.
 
 visitors table
 Stores visitor information.
 
 Fields:
-- id: Primary key.
-- name: Visitor's name.
-- email: Visitor's email address (unique).
-- token_hash: Hashed browser token.
-- created_at: Visitor registration date and time.
+- id
+- name
+- email
+- token_hash
+- created_at
 
 photos table
 Stores information about uploaded photographs.
 
 Fields:
-- id: Primary key.
-- visitor_id: References the visitors table.
-- photo_path: Location of the photograph.
-- original_name: Original uploaded filename.
-- file_type: Actual MIME type of the photograph.
-- file_size: Photograph size in bytes.
-- consent_given: Records photograph display consent.
-- uploaded_at: Upload date and time.
+- id
+- visitor_id
+- photo_path
+- original_name
+- file_type
+- file_size
+- consent_given
+- uploaded_at
 
 
 6. Setup and Installation Instructions
 Create the Database
 1. Open a browser.
-2. Visit `http://localhost/phpmyadmin/`.
+2. Visit phpmyadmin.
 3. Open the Import option.
-4. Select the project's `database.sql` file.
+4. Select the project's database.sql file.
 5. Click Import.
 
 This creates the visitor_slideshow database and its tables.
@@ -122,7 +122,7 @@ Security and Validation
 - browser tokens are generated using random_bytes().
 - only token hashes are stored in the database.
 - the uploads folder is excluded from Git except for its .gitkeep file.
-- the .env file, if used locally, must not be committed.
+  
 
 
 Future Improvements
