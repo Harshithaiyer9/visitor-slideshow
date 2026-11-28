@@ -1,4 +1,10 @@
-
+# Private environment configuration
 .env
+.env.*
+
+# Allow the example configuration
+!.env.example
+
+# Ignore uploaded photographs
 /uploads/*
 !/uploads/.gitkeep
